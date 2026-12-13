@@ -30,6 +30,148 @@ export type Certification = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "company-problems-lithuanian-residence-permit-shareholder-family",
+    title: "When Company Problems Put Your Lithuanian Residence Permit at Risk: A Real Case Involving a Shareholder and Her Family",
+    date: "2026-12-13",
+    category: "Immigration Law",
+    excerpt:
+      "A real case showing how a corporate dispute can affect a foreign shareholder's residence permit in Lithuania—and the residence rights of her family members.",
+    readTime: "10 min read",
+    content: `By Ieva Bakare
+
+Foreign nationals who establish or invest in a company in Lithuania often do so with the intention of developing a business and building a life here. In some cases, their right to reside in Lithuania, as well as that of their family members, depends on the activities of that company.
+
+But what happens when a disagreement between business partners affects the company's operations? Can an internal corporate dispute have consequences for a foreign shareholder's immigration status?
+
+A case I recently worked on illustrates how closely corporate law and immigration law can be connected, and why addressing such situations from both legal perspectives is important.
+
+## How a business dispute became an immigration matter
+
+The client was a shareholder and director of a Lithuanian company and held a temporary residence permit based on her business activities. Her family members also held residence permits connected to her legal residence in Lithuania.
+
+A dispute arose between the client and a former business partner concerning the company's management, assets and documentation. The circumstances surrounding the dispute affected the company's ability to continue its normal business operations.
+
+Although the matter initially appeared to be a corporate dispute, it eventually attracted the attention of the Migration Department.
+
+The Department requested additional information concerning the company's activities, particularly the number of people employed by the company during a certain period.
+
+For the client, the consequences of this situation extended far beyond the business itself. Her right to continue residing in Lithuania, together with that of her family, was potentially at risk.
+
+## Obtaining a residence permit is only the beginning
+
+One important aspect of Lithuanian immigration law that foreign business owners sometimes overlook is that obtaining a temporary residence permit does not mean that the circumstances under which it was issued are no longer relevant.
+
+Where a residence permit is issued on the grounds of business activities, the foreign national must continue to comply with the applicable legal requirements.
+
+Article 45 of the Law of the Republic of Lithuania on the Legal Status of Aliens regulates the issuance of temporary residence permits to foreign nationals engaging in lawful activities under the conditions established by law.
+
+Depending on the specific legal grounds under which the permit was issued, requirements may relate to the company's actual economic activities, employees, financial position, share capital and the foreign national's participation in the company.
+
+The Migration Department may subsequently examine whether the circumstances that justified the issuance of the residence permit continue to exist.
+
+Consequently, a company experiencing financial difficulties, operational interruptions or internal disagreements may also face immigration-related consequences where its shareholders or directors hold residence permits based on its activities.
+
+## When circumstances are beyond the shareholder's control
+
+What made this particular case more complex was the relationship between the company's operational difficulties and the ongoing dispute between its business partners.
+
+From an immigration perspective, the Migration Department was examining whether the company continued to satisfy the relevant requirements. From a corporate law perspective, however, there were circumstances that needed to be understood before conclusions could be drawn about the company's activities.
+
+A temporary interruption in business operations does not necessarily mean that a shareholder has abandoned the business or no longer intends to carry out genuine economic activities in Lithuania.
+
+At the same time, the existence of a corporate dispute does not automatically exempt a foreign national from complying with immigration legislation.
+
+This distinction is important. The circumstances must be examined individually, supported by appropriate evidence and assessed within the applicable legal framework.
+
+## My legal assessment of the case
+
+When I became involved in this matter, my first task was to understand the situation beyond the questions raised by the Migration Department.
+
+I examined the company's documentation, the client's immigration circumstances, the nature of the corporate dispute and the legal steps that had already been taken to address it.
+
+It was necessary to establish how the dispute had affected the company's operations and whether the available documentation supported the client's explanation.
+
+In this type of situation, simply informing the Migration Department that a disagreement exists between business partners is unlikely to be sufficient. The explanation must be supported by evidence that allows the institution to understand what happened, why it happened and what steps are being taken to address the situation.
+
+Following my assessment, I prepared a detailed legal submission to the Migration Department, addressing its concerns and presenting the relevant factual and legal circumstances.
+
+The objective was to ensure that the Department had a complete understanding of the situation before making a decision that could affect the client's immigration status and that of her family.
+
+## The outcome: The family retained their residence permits
+
+Following the submission of the legal arguments and supporting documentation, the matter was resolved without the revocation of the client's residence permit.
+
+Her family members were also able to retain their residence permits, and the client could continue addressing the company's business affairs without the additional uncertainty of losing her legal residence in Lithuania.
+
+The matter did not require court proceedings.
+
+For me, this case was another example of why timely legal intervention can be particularly valuable in administrative matters.
+
+Had the circumstances not been properly explained and documented at that stage, the client could potentially have faced a negative administrative decision, followed by the need to challenge it through an appeal.
+
+## Why the immigration consequences can extend to family members
+
+When a foreign national holds a residence permit based on business activities and their family members hold permits based on family reunification, their immigration circumstances are interconnected.
+
+A change in the legal status of the principal residence permit holder may have consequences for the residence rights of their dependants.
+
+This is particularly concerning where children are involved, where a family has already established its life in Lithuania, or where family members are employed or pursuing their education here.
+
+The consequences of a corporate dispute may therefore extend well beyond financial losses or disagreements concerning the management of a company.
+
+For foreign business owners, immigration considerations should form part of the wider legal assessment whenever significant changes occur within their companies.
+
+## Not every administrative dispute needs to reach the court
+
+Much of the discussion surrounding immigration law focuses on challenging negative decisions before administrative courts.
+
+However, legal assistance can be equally important before a negative decision is made.
+
+When the Migration Department requests additional information or raises concerns about the circumstances under which a residence permit was issued, the foreign national has an opportunity to explain the situation and provide relevant supporting evidence.
+
+That opportunity should not be underestimated.
+
+A properly prepared legal response can help clarify misunderstandings, address concerns and provide the institution with information that may not otherwise be apparent from the data available in public registers or administrative records.
+
+Of course, not every matter can be resolved at this stage. In some circumstances, court proceedings may become necessary. Nevertheless, where a matter can be resolved lawfully through communication with the competent institution, litigation may be avoided altogether.
+
+## What foreign business owners in Lithuania should keep in mind
+
+If your Lithuanian residence permit is based on business activities, it is important to consider the potential immigration consequences of significant changes within your company.
+
+Particular attention should be given to:
+
+- Disputes between shareholders or company directors.
+- Changes in the company's ownership or management structure.
+- A reduction in the number of employees.
+- Interruptions or suspension of business activities.
+- Difficulties accessing company assets or documentation.
+- Changes affecting the legal grounds under which your residence permit was issued.
+- Requests for additional information from the Migration Department.
+
+Where difficulties arise, maintaining proper documentation and taking timely steps to address them may become particularly important.
+
+It is also advisable to consider the immigration position of family members whose residence permits depend on the principal permit holder's legal status.
+
+Waiting until a negative decision has already been issued may significantly complicate the situation.
+
+## Final thoughts
+
+Having worked at both the Migration Department and the Supreme Administrative Court of Lithuania, I have seen how important it is to examine administrative matters within their full factual and legal context.
+
+A situation that initially appears to concern only immigration law may involve questions of corporate law, civil law or other areas of legislation.
+
+This case demonstrates why these matters should not always be examined in isolation.
+
+For a foreign shareholder, a disagreement with a business partner may be more than a commercial problem. It may affect the right to remain in Lithuania and the stability of an entire family.
+
+Understanding those consequences early and addressing them through appropriate legal measures can make a considerable difference.
+
+---
+
+Disclaimer: This article is based on a real case. Identifying information and certain case-specific details have been omitted to protect client confidentiality. The article is intended for general informational purposes and does not constitute individual legal advice. Each case must be assessed according to its particular circumstances and the applicable legislation.`,
+  },
+  {
     slug: "when-can-administrative-decision-be-challenged-lithuania",
     title: "When Can an Administrative Decision Be Challenged in Lithuania?",
     date: "2026-11-21",
